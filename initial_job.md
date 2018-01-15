@@ -36,10 +36,9 @@
 [Create User and Find root password](create_user_find_password)    
 
 ## Install python3 (Ref Link [click here](http://ask.xmodulo.com/install-python3-centos.html))    
-`sudo yum-builddep python`    
-`sudo wget https://www.python.org/ftp/python/3.5.1/Python-3.5.1.tgz`     
-`sudo tar xf Python-3.5.0.tgz`     
-`cd Python-3.5.1`    
-`sudo ./configure`
-`sudo make`    
-`sudo make install`   
+`sudo yum -y install yum-utils`    
+`sudo yum groupinstall development`    
+`sudo yum install https://centos7.iuscommunity.org/ius-release.rpm`     
+`sudo yum install python36u`    
+`sudo yum install python36u-pip`    
+`sudo yum install python36u-devel`    
