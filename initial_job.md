@@ -1,5 +1,6 @@
 ## Update yum
-`sudo yum -update`
+`sudo yum -update`    
+`sudo yum install wget`    
 
 ## Add User ([ref Link](https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-centos-quickstart))
 `sudo adduser test`    
@@ -13,12 +14,23 @@
 `sudo yum install openssh openssh-server openssh-clients openssl-libs`    
 `sudo systemctl restart sshd.service`    
 
-## Install httpd
+## Install httpd ([firewall ref Link](https://www.phpini.com/linux/rhel-centos-enable-firewall-ports))
 `sudo yum install httpd`  
-`sudo systemctl start firewall-cmd`  
+`sudo systemctl start firewalld`  
 `sudo firewall-cmd --permanent --add-port=80/tcp`     
 `sudo firewall-cmd --permanent --add-port=443/tcp`    
 `sudo firewall-cmd --permanent --add-port=3306/tcp`    
 `sudo firewall-cmd --permanent --add-port=22/tcp`    
-`sudo firewall-cmd --reload`
-`sudo systemctl start httpd`
+`sudo firewall-cmd --reload`    
+`sudo firewall-cmd --list-all` (check if success, or `netstat -tulpn`)    
+
+## Install MySQL 5.7  (Ref Link [click here](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-centos-7))    
+`sudo wget https://dev.mysql.com/get/mysql57-community-release-el7-9.noarch.rpm`    
+`sudo md5sum mysql57-community-release-el7-9.noarch.rpm`    
+`sudo rpm -ivh mysql57-community-release-el7-9.noarch.rpm`    
+`sudo yum install mysql-server`    
+`sudo systemctl start mysqld`  (To activate mysql server)    
+`sudo systemctl status mysqld` (Check if mysql server has been activated)    
+`sudo grep 'temporary password' /var/log/mysqld.log` (Write down the temporary password)     
+`sudo mysql_secure_installation`  (Re-set root password)    
+`mysqladmin -u root -p version`  (Check MySQL version)    
