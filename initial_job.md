@@ -2,7 +2,7 @@
 `sudo yum -update`    
 `sudo yum install wget`    
 
-## Add User ([ref Link](https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-centos-quickstart))
+## Add User ([ref Link](https://www.digitalocean.com/community/tutorials/how-to-add-and-delete-users-on-a-centos-7-server))
 `sudo adduser test`    
 `sudo passwd test`    
 `sudo usermod -aG wheel test` (create sudo right for user `test`)    
