@@ -33,4 +33,4 @@
 `sudo systemctl status mysqld` (Check if mysql server has been activated)    
 `sudo grep 'temporary password' /var/log/mysqld.log` (Write down the temporary password)     
 `sudo mysql_secure_installation`  (Re-set root password)    
-`mysqladmin -u root -p version`  (Check MySQL version)    
+[Create User and Find root password](create_user_find_password)
