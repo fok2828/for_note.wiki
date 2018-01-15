@@ -33,4 +33,13 @@
 `sudo systemctl status mysqld` (Check if mysql server has been activated)    
 `sudo grep 'temporary password' /var/log/mysqld.log` (Write down the temporary password)     
 `sudo mysql_secure_installation`  (Re-set root password)    
-[Create User and Find root password](create_user_find_password)
+[Create User and Find root password](create_user_find_password)    
+
+## Install python3 (Ref Link [click here](http://ask.xmodulo.com/install-python3-centos.html))    
+`sudo yum-builddep python`    
+`sudo wget https://www.python.org/ftp/python/3.5.1/Python-3.5.1.tgz`     
+`sudo tar xf Python-3.5.0.tgz`     
+`cd Python-3.5.1`    
+`sudo ./configure`
+`sudo make`    
+`sudo make install`   
