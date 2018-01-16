@@ -42,3 +42,12 @@
 `sudo yum install python36u`    
 `sudo yum install python36u-pip`    
 `sudo yum install python36u-devel`    
+
+## Install PHP 5.6  (Ref Link [click here](https://www.phpini.com/php/rhel-7-centos-7-yum-%E5%AE%89%E8%A3%9D-php-5-5-5-6-5-7))    
+`sudo wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm`    
+`sudo wget http://rpms.famillecollet.com/enterprise/remi-release-7.rpm`    
+`sudo rpm -Uvh remi-release-7*.rpm epel-release-7*.rpm`    
+`sudo vi /etc/yum.repos.d/remi.repo`  (set enable=1 at remi and remi-php56)        
+`sudo yum install php php-mysql php-gd`     
+`sudo yum install php-mbstring`    
+`sudo yum install php-dom`   
