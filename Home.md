@@ -24,6 +24,7 @@ Environment: Ubuntu 16.04 LTS
 * `passwd`    then, add user.    
 * `sudo apt-get update`    
 * `sudo apt-get install vim`    
+* `sudo apt-get install git`    
 * `sudo apt-get install net-tools`    
 * `sudo apt-get install apache2` turn on /etc/init.d/apache2 start    
 * `sudo apt-get install ssh` turn on /etc/init.d/apache2 start    
@@ -32,10 +33,15 @@ Environment: Ubuntu 16.04 LTS
 * `sudo apt-get install python-pip python-dev build-essential`    
 * `python -m pip install --upgrade pip`    
 * `python -m pip install --upgrade virtualenv`    
+* `sudo virtualenv /var/www/linebot`    
+
 
 ### Ref Link
 #### ssl
 https://certbot.eff.org/lets-encrypt/ubuntuxenial-apache
+#### Allow root login
+https://askubuntu.com/questions/951581/how-to-enable-ssh-root-access-ubuntu-16-04/951583
+
 
 Environment: CentOS 7     
 [set up all the thing I need](initial_job)
