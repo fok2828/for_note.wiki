@@ -7,3 +7,9 @@ The ref links are clear enough, just note something I encountered when I deploy 
 Ref:    
 https://www.linode.com/docs/web-servers/nginx/deploy-django-applications-using-uwsgi-and-nginx-on-ubuntu-14-04/    
 https://www.digitalocean.com/community/tutorials/how-to-serve-django-applications-with-uwsgi-and-nginx-on-ubuntu-14-04
+    
+    
+After you finish deploying, follow the following link to set ssl    
+
+Ref:    
+https://certbot.eff.org/lets-encrypt/ubuntuxenial-apache
