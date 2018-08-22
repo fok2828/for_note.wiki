@@ -45,3 +45,5 @@ https://askubuntu.com/questions/951581/how-to-enable-ssh-root-access-ubuntu-16-0
 
 Environment: CentOS 7     
 [set up all the thing I need](initial_job)
+
+https://www.digitalocean.com/community/tutorials/how-to-serve-django-applications-with-uwsgi-and-nginx-on-ubuntu-14-04
