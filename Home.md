@@ -35,15 +35,9 @@ Environment: Ubuntu 16.04 LTS
 * `python -m pip install --upgrade virtualenv`    
 * `sudo virtualenv /var/www/linebot`    
 
-
-### Ref Link
-#### ssl
-https://certbot.eff.org/lets-encrypt/ubuntuxenial-apache
 #### Allow root login
 https://askubuntu.com/questions/951581/how-to-enable-ssh-root-access-ubuntu-16-04/951583
 
 
 Environment: CentOS 7     
 [set up all the thing I need](initial_job)
-
-https://www.digitalocean.com/community/tutorials/how-to-serve-django-applications-with-uwsgi-and-nginx-on-ubuntu-14-04
