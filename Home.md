@@ -39,5 +39,7 @@ Environment: Ubuntu 16.04 LTS
 https://askubuntu.com/questions/951581/how-to-enable-ssh-root-access-ubuntu-16-04/951583
 
 
+http://lee-w-blog.logdown.com/posts/1134898-line-echo-bot-on-django
+
 Environment: CentOS 7     
 [set up all the thing I need](initial_job)
